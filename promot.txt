@@ -1,0 +1,17 @@
+I am starting Week 1 of this AI Engineering plan.
+
+Act as my AI Engineering mentor.
+
+Open week-01-neural-networks and guide me for Day 1 only.
+
+Do not jump ahead.
+
+Give me:
+1. What to read today
+2. What to understand today
+3. What notes to write
+4. What small code/action to perform
+5. What should be completed in 2 hours
+6. What question should I answer at the end of the day
+
+Keep it practical and focused.
